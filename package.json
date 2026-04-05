@@ -1,0 +1,12 @@
+{
+  "name": "assignment5",
+  "version": "1.0.0",
+  "description": "Retail Store Database - Node.js & MySQL",
+  "main": "retail_db.js",
+  "scripts": {
+    "test": "node retail_db.test.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.0.0"
+  }
+}
