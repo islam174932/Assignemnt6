@@ -1,4 +1,4 @@
-# Assignment 5 - Retail Store Database
+# Assignment 6 - Retail Store Database
 
 Node.js + MySQL project for managing products, suppliers, and sales.
 
